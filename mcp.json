@@ -1,6 +1,7 @@
 {
   "mcpServers": {
     "buzzmark": {
+      "type": "http",
       "url": "https://buzzmark.ai/mcp"
     }
   }

@@ -1,0 +1,23 @@
+{
+  "name": "buzzmark",
+  "displayName": "Buzzmark",
+  "version": "1.1.0",
+  "description": "Write, plan and schedule social media posts in your business's own voice for Instagram, LinkedIn, Facebook, X, Threads, TikTok, Pinterest, Bluesky and Google Business Profile. Nothing posts right away: drafts and scheduled posts stay on your Buzzmark calendar.",
+  "author": {
+    "name": "Piik Labs AB",
+    "email": "support@buzzmark.ai",
+    "url": "https://buzzmark.ai"
+  },
+  "homepage": "https://buzzmark.ai/ai-apps",
+  "repository": "https://github.com/piiklabs/buzzmark",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": ["social-media", "scheduling", "marketing", "content", "linkedin", "instagram", "x", "threads", "tiktok", "pinterest", "bluesky", "mcp"],
+  "skills": ["./skills/buzzmark"],
+  "mcpServers": {
+    "buzzmark": {
+      "type": "http",
+      "url": "https://buzzmark.ai/mcp"
+    }
+  }
+}
