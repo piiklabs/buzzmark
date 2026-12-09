@@ -9,7 +9,7 @@
     "url": "https://buzzmark.ai"
   },
   "homepage": "https://buzzmark.ai/ai-apps",
-  "repository": "https://github.com/piiklabs/buzzmark-cursor-plugin",
+  "repository": "https://github.com/piiklabs/buzzmark",
   "license": "MIT",
   "logo": "assets/logo.png",
   "keywords": ["social-media", "scheduling", "marketing", "content", "linkedin", "instagram", "x", "threads", "tiktok", "pinterest", "bluesky", "mcp"],
