@@ -1,8 +1,8 @@
 {
   "name": "buzzmark",
   "displayName": "Buzzmark",
-  "version": "1.1.0",
-  "description": "Write, plan and schedule social media posts in your business's own voice for Instagram, LinkedIn, Facebook, X, Threads, TikTok, Pinterest, Bluesky and Google Business Profile. Nothing posts right away: drafts and scheduled posts stay on your Buzzmark calendar.",
+  "version": "1.2.0",
+  "description": "Write, plan and schedule social media posts in your business's own voice for Instagram, LinkedIn, Facebook, X, Threads, TikTok, Pinterest, Bluesky and Google Business Profile. Posts never go out right away: drafts and scheduled posts stay on your Buzzmark calendar. With Inbox switched on, it answers comments, DMs and Google reviews when you say yes to each reply.",
   "author": {
     "name": "Piik Labs AB",
     "email": "support@buzzmark.ai",
